@@ -1,0 +1,6 @@
+{
+  "name": "Karta",
+  "description": "Nowoczesne konto, karta, oszczędności i inwestycje w jednej aplikacji.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
